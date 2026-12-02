@@ -65,6 +65,14 @@ aside {
     margin-top: 2rem;
 }
 
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 0.5rem;
+}
+
 nav {
     display: flex;
     gap: 0.5rem;
@@ -175,4 +183,21 @@ textarea:not(:placeholder-shown):valid {
         grid-column: 1;
         width: 100%;
     }
+}
+#error-container {
+  border: 2px solid #dc3545;
+  background-color: #fdecea;
+  color: #7a0014;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+#error-container ul {
+  margin: 0.25rem 0 0 1.25rem;
+}
+
+#annual-cost-message,
+#char-counter {
+  font-size: 0.9rem;
+  color:#666666;
 }
